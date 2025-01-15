@@ -5,7 +5,7 @@
 Esta sección está dedicada a los **recursos de estudiantes** disponibles exclusivamente para aquellos que tienen una cuenta de estudiante en nuestra institución. Aquí podrás encontrar enlaces y documentación esencial relacionada con este repositorio, incluyendo secretos y datos importantes para su configuración y uso.
 
 > [!NOTE]
-> Para acceder a estos recursos, asegúrate de iniciar sesión con tu cuenta de estudiante en OneDrive. Estos archivos son privados y accesibles únicamente con los permisos adecuados.
+> Para acceder a estos recursos, es indispensable iniciar sesión utilizando una cuenta de estudiante proporcionada por nuestra institución educativa en OneDrive. Estos archivos son privados y están disponibles únicamente para usuarios con una cuenta de estudiante de nuestra escuela.
 
 ---
 
